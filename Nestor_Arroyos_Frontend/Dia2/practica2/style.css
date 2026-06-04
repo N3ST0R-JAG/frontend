@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+}
+
+.capa-izquierda{
+    width: 30%;
+    height: 200px;
+    background-color: rgb(255, 3, 129);
+    margin: 50px 0 0 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(48, 89, 90);
+    position: absolute;
+    opacity: 0.5;
+    transition: 300ms;
+}
+
+.capa-derecha{
+    width: 30%;
+    height: 200px;
+    background-color: rgb(61, 14, 232);
+    margin: 150px 0 0 400px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(16, 33, 39);
+    position: absolute;
+    opacity: 0.5;
+    transition: 300ms;
+}
+
+.resaltar-capa:hover{
+    transform: scale(1.1);
+    opacity: 1;
+    z-index: 10;
+}
+
+.capa-emoji{
+    height: 50px;
+    width: 100px;
+    margin: 300px 0 0 -70px;
+    background-color: rgb(123, 12, 52);
+    border-radius: 0 25px 25px 0;
+    opacity: 0.6;
+    position: absolute;
+    text-align: center;
+    color: white;
+    transition: 250ms;    
+}
+
+#txt{
+    margin-top: 10px;
+}
+
+.capa-emoji:hover{
+    transform: scale(1.2);
+    margin-left: 0px;
+    opacity: 1;
+    box-shadow: 5px 5px 5px rgb(25, 53, 102);
+}

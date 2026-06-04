@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    text-align: center;
+    font-size: 18pt;
+    color: rgb(152, 156, 160);
+}
+
+.btn{
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+}
+.btn-send{
+    background-color: rgb(3, 80, 162);
+    color: white;
+    font-size: 15pt;
+}
+
+form{
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+}
+
+input[name="genero"]{
+    width: 10px;
+    display: inline;
+}
